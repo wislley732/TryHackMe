@@ -3,3 +3,4 @@
 | **Start Your Cyber Security Journey** | Introdução (Red/Blue Team & OSINT) | [Ver resumo](./start-your-cyber-security-journey/README.md) |
 | **Cryptography Basics** | Criptografia | [Ver resumo](./cryptography-basics/README.md) |
 | **Networking Concepts** | Redes de Computadores | [Ver resumo](./networking-concepts/README.md) |
+| **Linux Fundamentals** | Sistemas Operativos (Linux) | [Ver resumo](./linux-fundamentals/README.md) |
