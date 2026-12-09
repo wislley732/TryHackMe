@@ -5,3 +5,4 @@
 | **Networking Concepts** | Redes de Computadores | [Ver resumo](./networking-concepts/README.md) |
 | **Linux Fundamentals** | Sistemas Operativos (Linux) | [Ver resumo](./linux-fundamentals/README.md) |
 | **Windows and AD Fundamentals** | Sistemas Operativos & Active Directory | [Ver resumo](./windows-and-ad-fundamentals/README.md) |
+| **Command Line** | Linha de Comandos (Windows & PowerShell) | [Ver resumo](./command-line/README.md) |
