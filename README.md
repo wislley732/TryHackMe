@@ -8,3 +8,4 @@
 | **Command Line** | Linha de Comandos (Windows & PowerShell) | [Ver resumo](./command-line/README.md) |
 | **Cryptography** | Criptografia | [Ver resumo](./cryptography/README.md) |
 | **Web Hacking** | Segurança e Funcionamento de Aplicações Web | [Ver resumo](./web-hacking/README.md) |
+| **Security Solutions** | Soluções e Tecnologias de Defesa Cibernética | [Ver resumo](./security-solutions/README.md) |
