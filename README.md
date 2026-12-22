@@ -11,3 +11,4 @@
 | **Windows and AD Fundamentals** | Sistemas Operativos & Active Directory | [Ver resumo](./windows-and-ad-fundamentals/README.md) |
 | **Offensive Security Tooling** | Ferramentas de Reconhecimento, Enumeração e Pentest | [Ver resumo](./offensive-security-tooling/README.md) |
 | **Defensive Security Tooling** | Ferramentas de Monitorização, Análise e Defesa | [Ver resumo](./defensive-security-tooling/README.md) |
+| **Build Your Cyber Security Career** | Planeamento, Portefólio e Carreira em Cibersegurança | [Ver resumo](./build-your-cyber-security-career/README.md) |
