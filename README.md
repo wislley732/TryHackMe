@@ -14,3 +14,4 @@
 | **Build Your Cyber Security Career** | Planeamento, Portefólio e Carreira em Cibersegurança | [Ver resumo](./build-your-cyber-security-career/README.md) |
 | **OWASP Top 10 (2025)** | Principais Riscos e Vulnerabilidades em Aplicações Web | [Ver resumo](./owasp-top-10-2025/README.md) |
 | **Blue Team Introduction** | Fundamentos de Defesa e Operações de SOC | [Ver resumo](./blue-team-introduction/README.md) |
+| **SOC Team Internals** | Triagem, Classificação e Escalonamento de Alertas no SOC | [Ver resumo](./soc-team-internals/README.md) |
