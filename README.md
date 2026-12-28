@@ -15,3 +15,4 @@
 | **OWASP Top 10 (2025)** | Principais Riscos e Vulnerabilidades em Aplicações Web | [Ver resumo](./owasp-top-10-2025/README.md) |
 | **Blue Team Introduction** | Fundamentos de Defesa e Operações de SOC | [Ver resumo](./blue-team-introduction/README.md) |
 | **SOC Team Internals** | Triagem, Classificação e Escalonamento de Alertas no SOC | [Ver resumo](./soc-team-internals/README.md) |
+| **Core SOC Solutions** | Soluções Centrais de SOC: SIEM, EDR e SOAR | [Ver resumo](./core-soc-solutions/README.md) |
