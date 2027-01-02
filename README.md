@@ -17,3 +17,4 @@
 | **SOC Team Internals** | Triagem, Classificação e Escalonamento de Alertas no SOC | [Ver resumo](./soc-team-internals/README.md) |
 | **Core SOC Solutions** | Soluções Centrais de SOC: SIEM, EDR e SOAR | [Ver resumo](./core-soc-solutions/README.md) |
 | **Cyber Defence Frameworks** | Pyramid of Pain, Cyber Kill Chain e MITRE ATT&CK | [Ver resumo](./cyber-defence-frameworks/README.md) |
+| **Phishing Analysis** | Análise, Investigação e Defesa contra E-mails de Phishing | [Ver resumo](./phishing-analysis/README.md) |
